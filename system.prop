@@ -1,0 +1,8 @@
+# Fstab
+ro.postinstall.fstab.prefix=/system
+
+# USB MTP
+ro.sys.usb.storage.type=mtp
+
+# Disable crypto on bring-up build (Android 17 GSI on vendor SDK 31)
+ro.crypto.state=unsupported
